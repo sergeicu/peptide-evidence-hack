@@ -1,32 +1,8 @@
 # Peptides: Claims vs Evidence — starter pack
 
-SF × MIT Hack Day. Agents that audit the evidence behind a peptide.
-
-Everything here is public data and public APIs. No lab, no GPU, no biology
-background. If you can write Python and call an API you can compete.
-
-## Five minutes to your first number
-
-```bash
-git clone https://github.com/sergeicu/peptide-evidence-hack
-cd peptide-evidence-hack
-python -m pip install -e ".[dev]"
-
-make smoke            # hit every API once. DO THIS FIRST.
-make test             # 26 offline tests, no network needed
-
-python tracks/1_evidence_graph/run.py --compound BPC-157
-```
-
-That last command builds an evidence card with no LLM involved. It is the
-baseline you have to beat.
-
-> **Read this before you trust anything in here.** The API clients were written
-> against the documented request and response shapes but could not be executed
-> on the machine that built them, because outbound access to these hosts was
-> blocked there. `make smoke` is therefore the real integration test. If a check
-> fails, it is a bug in this repo — fix it and open a PR, because everyone else
-> in the room is about to hit the same thing.
+Everything here is public data and public APIs. 
+Use app.autolab.ai to claim GPUs/CPUs for training. 
+To train on app.autolab.ai - you will need a GitHub account and an open source CLI tool (get it here - https://docs.autolab.ai/guides/coding-agents/). 
 
 ## What's here
 
@@ -120,13 +96,35 @@ See `data/gold/VERDICTS.md` for the verdict vocabulary.
    For the evidence tracks, beat the counts-only baseline in
    `tracks/2_claim_to_source/run.py`, which never reads a paper.
 4. A verdict with no document is not an answer.
-5. This repo grades evidence. It does not produce protocols, doses or sourcing,
-   and neither should anything built on it.
+
+
+## Smoke test (run this first) 
+
+```bash
+git clone https://github.com/sergeicu/peptide-evidence-hack
+cd peptide-evidence-hack
+python -m pip install -e ".[dev]"
+
+make smoke            # hit every API once. DO THIS FIRST.
+make test             # 26 offline tests, no network needed
+
+python tracks/1_evidence_graph/run.py --compound BPC-157
+```
+
+That last command builds an evidence card with no LLM involved. It is the
+baseline you have to beat.
+
+> **Read this before you trust anything in here.** The API clients were written
+> against the documented request and response shapes but could not be executed
+> on the machine that built them, because outbound access to these hosts was
+> blocked there. `make smoke` is therefore the real integration test. If a check
+> fails, it is a bug in this repo — fix it and open a PR, because everyone else
+> in the room is about to hit the same thing.
+
 
 ## Rate limits and API keys
 
-Everything works without keys, but you will be sharing one room's IP with forty
-other people. The HTTP layer caches every response to `cache/` — leave that on.
+The HTTP layer caches every response to `cache/` — leave that on.
 
 ```bash
 export NCBI_API_KEY=...     # free, raises PubMed from 3 to 10 req/s

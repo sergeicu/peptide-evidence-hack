@@ -1,6 +1,6 @@
-# Track 1 — Evidence graph
+# Track 1 - Evidence graph
 
-**Build:** an agent that takes a compound and returns every paper behind it —
+**Build:** an agent that takes a compound and returns every paper behind it -
 how many independent groups produced them, which were animal and which were
 human, how many subjects, what dose, what route. One card per compound, every
 number linked to its source.
@@ -16,10 +16,10 @@ python tracks/1_evidence_graph/solution.py --compound BPC-157        # your turn
 
 `baseline.py` makes about ten API calls and produces a card with **no LLM at
 all**. Species and study design come off PubMed's MeSH headings, not from a
-model. Look at its output before you write anything — a surprising amount of
+model. Look at its output before you write anything - a surprising amount of
 this track is free, and your agent has to be better than free.
 
-## What free cannot do — this is your actual job
+## What free cannot do - this is your actual job
 
 | Field | Why the baseline can't | Where to get it |
 |---|---|---|
@@ -33,7 +33,7 @@ this track is free, and your agent has to be better than free.
 
 MeSH gives you ground truth for species and study design. Run your LLM
 extraction on those two fields as well, compare against MeSH, and you have a
-measured error rate for your own pipeline — which tells you how much to trust
+measured error rate for your own pipeline - which tells you how much to trust
 it on dose and sample size, where there is no ground truth. Put that number in
 your demo. Almost nobody does this and it is the difference between a demo and
 a result.
@@ -48,7 +48,7 @@ m["share_independent_of_top_author"]       # how much is genuinely independent
 ```
 
 "500 papers" and "500 papers from one lab" are different evidence bases. The
-affiliation clustering is deliberately crude — improving it is a real
+affiliation clustering is deliberately crude - improving it is a real
 contribution, and a better version should disagree with this one on specific
 compounds in a way you can defend.
 

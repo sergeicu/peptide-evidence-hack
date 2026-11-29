@@ -1,4 +1,4 @@
-# Track 3 — Safety record
+# Track 3 - Safety record
 
 **Build:** an agent that pulls adverse event reports and case reports for
 compounds that were never approved, and says what has actually been reported
@@ -44,7 +44,7 @@ attached to yours.
 BPC-157 went into FDA 503A Category 2 in September 2023 and came out in April
 2026, and coming out is not the same as being permitted. If your card prints a
 status it prints the document and the date. The `status_hypothesis` column in
-`data/compounds.csv` is explicitly a guess — correcting it against the FDA
+`data/compounds.csv` is explicitly a guess - correcting it against the FDA
 record is task zero.
 
 See `README.md`.

@@ -2,9 +2,7 @@
 
 ## The task
 
-People online make a lot of claims about peptides (short chains of amino acids,
-sold as supplements or "research chemicals" for healing, weight loss, ageing and
-so on). Most of these claims are never checked against real studies.
+People online make a lot of claims about peptides. Most of these claims are never checked against real studies.
 
 **Your job: build something that checks a peptide claim against public data and
 says how good the evidence really is.** Pick one of four tracks:

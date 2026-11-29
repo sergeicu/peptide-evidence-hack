@@ -1,4 +1,4 @@
-# Track 2 — Claim to source
+# Track 2 - Claim to source
 
 **Build:** an agent that takes a claim as it is actually written on a forum or
 a vendor page and comes back with the primary document, or with nothing, which
@@ -29,10 +29,10 @@ Write the other 38 claims from real vendor pages and forum posts, confirm all
 rewards an agent that always says it. The scorer prints the best constant
 predictor next to your score and tells you whether you beat it. It also prints:
 
-- **control accuracy** — only compounds where the answer is knowable: approved
+- **control accuracy** - only compounds where the answer is knowable: approved
   drugs, and the one that ran human trials and failed them. Fail here and you
   are broken whatever your overall number says.
-- **unresolvable rate** (`--resolve`) — cited identifiers that don't resolve
+- **unresolvable rate** (`--resolve`) - cited identifiers that don't resolve
   against the live APIs. Your hallucinated-citation rate, and the single most
   interesting number you can put on screen at 6:30.
 
